@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Real Estate Listings</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .property { border: 1px solid #ddd; padding: 10px; margin-bottom: 15px; }
+        .property img { width: 200px; height: 150px; object-fit: cover; }
+        .search { margin-bottom: 20px; }
+        .form { margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <h1>Real Estate Listings</h1>
+    
+    <!-- Search Filters -->
+    <div class="search">
+        <label>Search by Location:</label>
+        <input type="text" placeholder="Enter city or area">
+        <button>Search</button>
+    </div>
+
+    <!-- Property Listings -->
+    <div class="property">
+        <h3>Modern Apartment</h3>
+        <img src="https://www.pixelstalk.net/wp-content/uploads/2016/10/Photos-Apartment-HD.jpg" alt="Apartment Image">
+        <p>Price: $300,000</p>
+        <p>Location: Downtown</p>
+        <p>3 bedrooms, 2 bathrooms</p>
+    </div>
+
+    <div class="property">
+        <h3>Family Home</h3>
+        <img src="https://images7.alphacoders.com/341/341475.jpg" alt="House Image">
+        <p>Price: $450,000</p>
+        <p>Location: Suburb</p>
+        <p>4 bedrooms, 3 bathrooms</p>
+    </div>
+
+    <!-- Inquiry Form -->
+    <div class="form">
+        <h2>Contact Us</h2>
+        <form>
+            <label>Name:</label>
+            <input type="text" required><br><br>
+            <label>Email:</label>
+            <input type="email" required><br><br>
+            <label>Message:</label>
+            <textarea required></textarea><br><br>
+            <button type="submit">Send Inquiry</button>
+        </form>
+    </div>
+</body>
+</html>
